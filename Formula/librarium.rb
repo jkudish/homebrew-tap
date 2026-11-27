@@ -1,28 +1,28 @@
-# candidate-sha: 214ec6b5b9cd219e0e48cab2e05457320d62a5bd
-# candidate-fingerprint: sha256:8db256fd39e3b0af72a976d855d831c92340c0f2c0fb0ac84cd51ef92abc469c
+# candidate-sha: f4e2d457c13fa15ed7f900325695815cffeef814
+# candidate-fingerprint: sha256:1a491ff254e567881b616b3538623dc9a58c5b64f64250e333f9c5e487b461eb
 class Librarium < Formula
   desc "Evidence-aware multi-provider research"
   homepage "https://librarium.si"
-  version "2.0.2"
+  version "2.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jkudish/librarium/releases/download/v2.0.2/librarium-macos-arm64"
-      sha256 "e613987866b0b93cce0b4283d7cc23b343eb2d549e7f478601e7e40a18d07354"
+      url "https://github.com/jkudish/librarium/releases/download/v2.1.0/librarium-macos-arm64"
+      sha256 "fd72bffeb0c86d5a6a30943f0f6f8c620dd70049405dca225e62767870b300c5"
     else
-      url "https://github.com/jkudish/librarium/releases/download/v2.0.2/librarium-macos-x64"
-      sha256 "ace2bdc022a2cb406ee37c8c4f0e04fe73ba775c796ff40280bb539b184d6085"
+      url "https://github.com/jkudish/librarium/releases/download/v2.1.0/librarium-macos-x64"
+      sha256 "10139345d221a66af00ffea1864fbc58cd7440dd074c8175f3ee27ec31962f9d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jkudish/librarium/releases/download/v2.0.2/librarium-linux-arm64"
-      sha256 "2eaa6e7ab83547f0f6b59c3d24f1df01bbdff2309843c11b9a93ab9623aee0d3"
+      url "https://github.com/jkudish/librarium/releases/download/v2.1.0/librarium-linux-arm64"
+      sha256 "a8e9b9f5873232b985e267c8b3153db2fb66ac78951d110bf7fce8f51efa36d4"
     else
-      url "https://github.com/jkudish/librarium/releases/download/v2.0.2/librarium-linux-x64"
-      sha256 "4104268dfed425ed563b5e6ab73e7f9dba65cbf46427649736ca8b68cc91fd20"
+      url "https://github.com/jkudish/librarium/releases/download/v2.1.0/librarium-linux-x64"
+      sha256 "0587069c27b7c76586871a8d8a63848aff04e507a123a09246e08a0c561822d9"
     end
   end
 
